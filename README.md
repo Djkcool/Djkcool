@@ -2,6 +2,7 @@
 - 🌱 I’m currently learning Java and C.
 - ⌨️ I have some basic experience in Batch, Python, HTML, CSS and JS.
 - 🤖 I have some experience with AI assisted programming with models like Gemini 4 Hydrogen.
+- 🎮 I am proficient with the Godot game engine and its GDScript programming language. 
 - 🧑‍💻 I mainly program in C# and Java.
 - 💞️ I’m looking to collaborate on lower-level development.
 - 📫 Reach me on Discord at Djkcool.
